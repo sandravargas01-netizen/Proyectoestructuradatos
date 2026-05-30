@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Personajes Marvel</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Personajes Marvel</h1>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="contenido.html">Personajes</a>
+            <a href="noticias.html">Noticias</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Registro de Personajes</h2>
+
+        <form id="formPersonaje">
+
+            <input
+                type="text"
+                id="nombrePersonaje"
+                placeholder="Nombre del personaje"
+                required>
+
+            <input
+                type="text"
+                id="descripcion"
+                placeholder="Descripción"
+                required>
+
+            <input
+                type="text"
+                id="habilidades"
+                placeholder="Habilidades separadas por comas"
+                required>
+
+            <input
+                type="text"
+                id="url_imagen"
+                placeholder="URL de la imagen"
+                required>
+
+            <input
+                type="number"
+                id="edad"
+                placeholder="Edad"
+                required>
+
+            <input
+                type="number"
+                id="altura"
+                placeholder="Altura"
+                required>
+
+            <label>
+                Es Villano
+                <input
+                    type="checkbox"
+                    id="esVillano">
+            </label>
+
+            <button type="submit">
+                Guardar Personaje
+            </button>
+
+        </form>
+
+        <div class="botones">
+
+            <button onclick="ordenarNombre()">
+                Ordenar por Nombre
+            </button>
+
+            <button onclick="ordenarEdad()">
+                Ordenar por Edad
+            </button>
+
+        </div>
+
+        <div id="contenedorTarjetas"></div>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
